@@ -1,0 +1,23 @@
+{
+  "hw_info": {
+    "platform": "Linux-6.6.137.1-1.azl3-x86_64-with-glibc2.41",
+    "python_version": "3.12.13",
+    "numpy_version": "1.26.4",
+    "n_names": 50
+  },
+  "benchmark_summary": {
+    "plain_mc": {
+      "mean_se": 0.00013323838139438996,
+      "mean_runtime_s": 0.4225737452507019
+    },
+    "quasi_mc": {
+      "mean_se": 0.00015123490898921109,
+      "mean_runtime_s": 0.4899510145187378
+    },
+    "cv_mc": {
+      "mean_se": 0.00019796846954089014,
+      "mean_runtime_s": 1.40315580368042
+    }
+  },
+  "validation_mean_error": 0.00021838156739681925
+}

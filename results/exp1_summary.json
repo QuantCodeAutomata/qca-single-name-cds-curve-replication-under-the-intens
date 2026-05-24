@@ -1,0 +1,22 @@
+{
+  "1-gamma": {
+    "params": "MultiGammaParams(a=1.0, gammas=[0.5], lambdas=[1.0])",
+    "n_calibrated": 125,
+    "calibration_time_s": 0.05942511558532715,
+    "max_survival_mismatch": 5.551115123125783e-16,
+    "mean_survival_mismatch": 1.0880185641326534e-16,
+    "positivity_pass_rate": 1.0,
+    "monotonicity_pass_rate": 1.0,
+    "scaling_pass_rate": 1.0
+  },
+  "2-gamma": {
+    "params": "MultiGammaParams(a=1.0, gammas=[0.3, 0.2], lambdas=[0.8, 2.0])",
+    "n_calibrated": 125,
+    "calibration_time_s": 0.05953526496887207,
+    "max_survival_mismatch": 5.551115123125783e-16,
+    "mean_survival_mismatch": 9.681144774731365e-17,
+    "positivity_pass_rate": 1.0,
+    "monotonicity_pass_rate": 1.0,
+    "scaling_pass_rate": 1.0
+  }
+}
